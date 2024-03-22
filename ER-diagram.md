@@ -1,1 +1,1 @@
-![image](https://github.com/PeakQuiz-group12/PeakQuiz-backend/assets/114171733/b3183b6d-c9a8-45fb-a6e1-2e3eb6a0f423)
+![image](https://github.com/PeakQuiz-group12/PeakQuiz-backend/assets/114171733/3cb5b4b5-78b7-4c9f-9a4f-bd3b00f3441c)
