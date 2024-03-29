@@ -1,10 +1,6 @@
-
-
-[PeakQuiz.pdf](https://github.com/PeakQuiz-group12/PeakQuiz-backend/files/14806532/PeakQuiz.pdf)
-
-
-
-litt notes: 
-- ser ikke vits å dupe koblinger for admin og user: bare viser det som er unikt
-- har valgt å droppe login siden den blir for sentralisert når fokuset burde ligge på create quiz
-- UC 10 (receiving game feedback) extender ikke play quiz (UC 13) fordi denne ikke er optiopnal 
+![PeakQuiz](https://github.com/PeakQuiz-group12/PeakQuiz-backend/assets/114171733/312d6aa9-f259-4b1b-b3f2-c1b04687fa82)
+___
+For reference: 
+- Duplicating connections for admin and user is redundant. Hence, only important UC's of admin are shown
+- Drop login UC as it would become a central UC when the focus should be on the quiz aspects, e.g UC 2 - Create/edit quiz
+- UC 10 (receiving game feedback) does not extend play quiz (UC 13) as it is NOT optional. It is a mandatory summary for each quiz played
